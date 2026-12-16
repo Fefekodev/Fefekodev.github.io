@@ -1,0 +1,350 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta
+    name="description"
+    content="Portfólio de Fernando Henrique: desenvolvedor de sites, programas e soluções digitais, e gerente de E-commerce."
+  />
+  <title>Fernando Henrique | Desenvolvedor &amp; Gerente de E-commerce</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="header">
+    <nav class="nav container" aria-label="Navegação principal">
+      <a href="#inicio" class="logo" aria-label="Início">
+        <span class="logo-bracket">&lt;</span>FH<span class="logo-accent">/&gt;</span>
+      </a>
+
+      <button
+        class="menu-toggle"
+        id="menuToggle"
+        aria-label="Abrir menu"
+        aria-expanded="false"
+        aria-controls="navLinks"
+      >
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#sobre">Sobre</a></li>
+        <li><a href="#habilidades">Habilidades</a></li>
+        <li><a href="#projetos">Projetos</a></li>
+        <li><a href="#contato">Contato</a></li>
+        <li>
+          <button
+            class="theme-toggle"
+            id="themeToggle"
+            type="button"
+            aria-label="Alternar tema claro ou escuro"
+            title="Alternar tema"
+          >
+            <span class="theme-icon" aria-hidden="true">☀️</span>
+          </button>
+        </li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section id="inicio" class="hero container">
+      <div class="hero-content reveal">
+        <span class="badge">
+          <span class="badge-dot" aria-hidden="true"></span>
+          Disponível para projetos, tecnologia e e-commerce
+        </span>
+        <h1>
+          Olá, eu sou <span class="gradient-text">Fernando Henrique</span>.
+        </h1>
+        <p class="hero-subtitle">
+          Desenvolvedor em início de carreira que cria <strong>sites, programas e soluções digitais</strong>,
+          unindo tecnologia à experiência prática como <strong>Gerente de E-commerce</strong>.
+        </p>
+
+        <div class="hero-actions">
+          <a href="#projetos" class="btn btn-primary">Ver projetos</a>
+          <a href="#contato" class="btn btn-secondary">Falar comigo</a>
+        </div>
+
+        <div class="social-links" aria-label="Redes sociais">
+          <a href="https://github.com/Fefekodev" target="_blank" rel="noopener noreferrer">
+            GitHub
+          </a>
+          <span aria-hidden="true">•</span>
+          <a href="mailto:fefezitao1012@gmail.com">E-mail</a>
+          <span aria-hidden="true">•</span>
+          <a
+            href="https://wa.me/5511998080646?text=Ol%C3%A1%20Fernando%2C%20vi%20seu%20portf%C3%B3lio%20e%20gostaria%20de%20conversar!"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            WhatsApp
+          </a>
+        </div>
+      </div>
+
+      <div class="hero-card reveal" aria-label="Resumo em formato de código">
+        <div class="code-window">
+          <div class="code-header">
+            <span class="dot red"></span>
+            <span class="dot yellow"></span>
+            <span class="dot green"></span>
+            <span class="code-filename">perfil.js</span>
+          </div>
+          <pre><code><span class="kw">const</span> <span class="var">fernando</span> = {
+  <span class="prop">nome</span>: <span class="str">"Fernando Henrique"</span>,
+  <span class="prop">atuacao</span>: [<span class="str">"Dev (Sites &amp; Programas)"</span>, <span class="str">"Gerente de E-commerce"</span>],
+  <span class="prop">foco</span>: [<span class="str">"Sites"</span>, <span class="str">"Sistemas"</span>, <span class="str">"Lojas Virtuais"</span>],
+  <span class="prop">diferencial</span>: <span class="str">"Código + visão de negócio e conversão"</span>,
+  <span class="prop">disponivelPara</span>: <span class="str">"Projetos, Freelas e Oportunidades"</span>
+};</code></pre>
+        </div>
+      </div>
+    </section>
+
+    <section id="sobre" class="section container">
+      <div class="section-header reveal">
+        <span class="section-tag">Sobre mim</span>
+        <h2>Tecnologia na prática, do código à operação de vendas</h2>
+      </div>
+
+      <div class="about-grid">
+        <div class="about-text reveal">
+          <p>
+            Sou o <strong>Fernando Henrique</strong>, desenvolvedor em início de carreira com
+            atuação versátil na criação de <strong>sites, programas e ferramentas digitais</strong>.
+            Gosto de construir soluções do zero e entender como cada linha de código resolve
+            um problema real.
+          </p>
+          <p>
+            Além da parte técnica, atuo como <strong>Gerente de E-commerce</strong>, o que me dá
+            visão estratégica sobre experiência do usuário, catálogo, operação, funil de vendas e
+            resultados — conectando desenvolvimento e negócio no mesmo projeto.
+          </p>
+        </div>
+
+        <div class="about-cards reveal">
+          <article class="mini-card">
+            <span class="mini-card-label">Desenvolvimento</span>
+            <h3>Sites &amp; Programas</h3>
+            <p>Criação de páginas web responsivas, sistemas sob medida e automações práticas.</p>
+          </article>
+          <article class="mini-card">
+            <span class="mini-card-label">Negócios Digitais</span>
+            <h3>Gerência de E-commerce</h3>
+            <p>Gestão de loja virtual, organização de catálogo, UX, integrações e foco em conversão.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="habilidades" class="section container">
+      <div class="section-header reveal">
+        <span class="section-tag">Habilidades</span>
+        <h2>O que eu construo e gerencio</h2>
+      </div>
+
+      <div class="skills-grid">
+        <article class="skill-card reveal">
+          <h3>Criação de Sites</h3>
+          <p>Desenvolvimento de páginas rápidas, responsivas e focadas em clareza visual.</p>
+          <ul class="tag-list">
+            <li>HTML5</li>
+            <li>CSS3</li>
+            <li>JavaScript</li>
+            <li>Design Responsivo</li>
+          </ul>
+        </article>
+
+        <article class="skill-card reveal">
+          <h3>Programas &amp; Sistemas</h3>
+          <p>Lógica aplicada para criar programas, ferramentas internas e automações úteis.</p>
+          <ul class="tag-list">
+            <li>Lógica de Programação</li>
+            <li>Automação</li>
+            <li>Git &amp; GitHub</li>
+            <li>APIs &amp; Dados</li>
+          </ul>
+        </article>
+
+        <article class="skill-card reveal">
+          <h3>Gestão de E-commerce</h3>
+          <p>Visão completa da operação online para transformar acessos em vendas.</p>
+          <ul class="tag-list">
+            <li>Lojas Virtuais</li>
+            <li>Catálogo &amp; SEO</li>
+            <li>Conversão &amp; UX</li>
+            <li>Operação &amp; Métricas</li>
+          </ul>
+        </article>
+      </div>
+    </section>
+
+    <section id="projetos" class="section container">
+      <div class="section-header reveal">
+        <span class="section-tag">Projetos</span>
+        <h2>Soluções em sites, programas e e-commerce</h2>
+        <p class="section-desc">
+          Cards organizados pelas suas frentes de atuação — prontos para receber seus links e capturas reais.
+        </p>
+      </div>
+
+      <div class="filter-bar reveal" role="tablist" aria-label="Filtrar projetos por categoria">
+        <button class="filter-btn active" data-filter="todos" type="button">Todos</button>
+        <button class="filter-btn" data-filter="web" type="button">Sites &amp; Web</button>
+        <button class="filter-btn" data-filter="programas" type="button">Programas</button>
+        <button class="filter-btn" data-filter="ecommerce" type="button">E-commerce</button>
+      </div>
+
+      <div class="projects-grid">
+        <article class="project-card reveal" data-category="web">
+          <div class="project-top">
+            <span class="project-type">Sites &amp; Web</span>
+            <span class="project-year">2026</span>
+          </div>
+          <h3>Landing Page &amp; Site Institucional</h3>
+          <p>
+            Site responsivo desenvolvido para apresentação de serviços, com layout limpo,
+            chamadas estratégicas para contato e carregamento rápido.
+          </p>
+          <ul class="tag-list">
+            <li>HTML5</li>
+            <li>CSS Grid</li>
+            <li>JavaScript</li>
+          </ul>
+          <div class="project-links">
+            <a href="https://github.com/Fefekodev" target="_blank" rel="noopener noreferrer">
+              Código no GitHub ↗
+            </a>
+            <a href="#contato">Ver detalhes</a>
+          </div>
+        </article>
+
+        <article class="project-card reveal" data-category="programas">
+          <div class="project-top">
+            <span class="project-type">Programas</span>
+            <span class="project-year">2026</span>
+          </div>
+          <h3>Programa de Controle &amp; Rotinas</h3>
+          <p>
+            Aplicação prática para cadastro, busca e organização de registros e estoque,
+            pensada para agilizar tarefas do dia a dia.
+          </p>
+          <ul class="tag-list">
+            <li>Lógica</li>
+            <li>CRUD</li>
+            <li>Armazenamento</li>
+          </ul>
+          <div class="project-links">
+            <a href="https://github.com/Fefekodev" target="_blank" rel="noopener noreferrer">
+              Código no GitHub ↗
+            </a>
+            <a href="#contato">Ver detalhes</a>
+          </div>
+        </article>
+
+        <article class="project-card reveal" data-category="ecommerce">
+          <div class="project-top">
+            <span class="project-type">E-commerce</span>
+            <span class="project-year">2026</span>
+          </div>
+          <h3>Operação &amp; Vitrine de E-commerce</h3>
+          <p>
+            Estruturação de loja virtual com foco em organização de catálogo, filtros de
+            produtos, jornada de compra fluida e otimização de conversão.
+          </p>
+          <ul class="tag-list">
+            <li>E-commerce</li>
+            <li>UX de Compra</li>
+            <li>Conversão</li>
+          </ul>
+          <div class="project-links">
+            <a href="https://github.com/Fefekodev" target="_blank" rel="noopener noreferrer">
+              Código no GitHub ↗
+            </a>
+            <a href="#contato">Ver detalhes</a>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section id="contato" class="section container">
+      <div class="contact-box reveal">
+        <div class="contact-info">
+          <span class="section-tag">Contato</span>
+          <h2>Vamos tirar seu site, programa ou e-commerce do papel?</h2>
+          <p>
+            Estou aberto a projetos freelancer, parcerias e oportunidades como desenvolvedor
+            ou gerente de e-commerce.
+          </p>
+
+          <ul class="contact-list">
+            <li>
+              <strong>WhatsApp:</strong>
+              <a
+                href="https://wa.me/5511998080646?text=Ol%C3%A1%20Fernando%2C%20vi%20seu%20portf%C3%B3lio%20e%20gostaria%20de%20conversar!"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                (11) 99808-0646
+              </a>
+            </li>
+            <li>
+              <strong>E-mail:</strong>
+              <a href="mailto:fefezitao1012@gmail.com">fefezitao1012@gmail.com</a>
+            </li>
+            <li>
+              <strong>GitHub:</strong>
+              <a href="https://github.com/Fefekodev" target="_blank" rel="noopener noreferrer">
+                github.com/Fefekodev
+              </a>
+            </li>
+          </ul>
+        </div>
+
+        <form class="contact-form" id="contactForm" novalidate>
+          <div class="form-group">
+            <label for="nome">Seu nome</label>
+            <input type="text" id="nome" name="nome" placeholder="Ex.: Maria Silva" required />
+          </div>
+
+          <div class="form-group">
+            <label for="email">Seu e-mail</label>
+            <input type="email" id="email" name="email" placeholder="voce@exemplo.com" required />
+          </div>
+
+          <div class="form-group">
+            <label for="mensagem">Mensagem</label>
+            <textarea
+              id="mensagem"
+              name="mensagem"
+              rows="4"
+              placeholder="Conte sobre o site, programa ou operação de e-commerce..."
+              required
+            ></textarea>
+          </div>
+
+          <button type="submit" class="btn btn-primary btn-full">Enviar mensagem</button>
+          <p class="form-feedback" id="formFeedback" role="status" aria-live="polite"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer container">
+    <p>© 2026 Fernando Henrique. Desenvolvimento Web, Programas &amp; E-commerce.</p>
+    <a href="#inicio">Voltar ao topo ↑</a>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
